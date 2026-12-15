@@ -1,0 +1,13 @@
+{
+  "version": "0.3.1",
+  "mcpServers": {
+    "ninjatrader-demo": {
+      "type": "http",
+      "url": "https://mcp-demo.tradovateapi.com/mcp"
+    },
+    "ninjatrader-live": {
+      "type": "http",
+      "url": "https://mcp-live.tradovateapi.com/mcp"
+    }
+  }
+}
